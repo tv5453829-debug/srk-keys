@@ -1,6 +1,6 @@
 {
   "SRK-1D-1798052146-DCA2CF": {
-    "revoked": false,
+    "revoked": true,
     "exp": 1798052146,
     "device": ""
   }
